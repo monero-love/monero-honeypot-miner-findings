@@ -2,6 +2,25 @@
 
 At 22:45 UTC on December 1, 2026, SupportXMR, HashVault and C3Pool reported **31.603179390002 XMR paid**, **0.040593404847 XMR unpaid** and **921.889 kH/s** across five Monero addresses we recovered from honeypot miner samples or their recorded launch settings. `.16` and `.b0s` accounted for every reported payout and all the hashrate in that snapshot.
 
+## Safety warning
+
+The `samples/` directory contains live Linux malware in AES-256 encrypted ZIP archives. The password is `password`. Do not extract or execute these files on a normal workstation, server or production network. The archives are supplied for defensive research in an isolated environment.
+
+## Repository contents
+
+| Path | Contents |
+|---|---|
+| [`evidence/`](evidence/) | Hashrate source data and chart, payout ledger, and SupportXMR dashboard captures |
+| [`analysis/binary-provenance.md`](analysis/binary-provenance.md) | Detailed static findings, embedded components, build bounds and limitations |
+| [`analysis/tables/`](analysis/tables/) | Wallet mappings, endpoints, session evidence and machine-readable findings |
+| [`analysis/strings/`](analysis/strings/) | Static strings retained from binaries and deployment scripts |
+| [`analysis/disassembly/`](analysis/disassembly/) | Static disassembly listings for the three complete ELF samples |
+| [`analysis/scripts/`](analysis/scripts/) | Analysis and validation scripts used for the retained results |
+| [`samples/`](samples/) | Password-protected samples and carved embedded components |
+| [`SHA256SUMS`](SHA256SUMS) | SHA-256 manifest for every published research file |
+
+The repository contains the complete filtered dataset underlying the article. It does not include the unrelated records from the broader 1,018-file honeypot quarantine snapshot.
+
 ## Hashrate and worker observations
 
 The combined SupportXMR hashrate for `.16` and `.b0s` peaked at **1.022294 MH/s** at 20:37:44 UTC on December 1, 2026, across 480 matching timestamps. SupportXMR showed two active worker labels at 22:53 UTC that day, `16` and `b0s`. The highest directly observed count was three on November 6, 2026 at 01:14 UTC, when SupportXMR also showed `kworker`. A single label may represent multiple machines behind a proxy. The retained histories cannot establish an all-time worker count.
@@ -82,4 +101,14 @@ The shared SupportXMR fallbacks were `pool-fr.supportxmr[.]com:5555`, `pool-phx.
 | [Payout ledger](evidence/payout-ledger.csv) | 486 pool records with full transaction hashes |
 | [SupportXMR dashboard for .16](evidence/supportxmr-89PN.png) | December 1, 2026 at 22:50 UTC |
 | [SupportXMR dashboard for .b0s](evidence/supportxmr-4ALM.png) | December 1, 2026 at 22:50 UTC |
-| [SHA-256 checksums](SHA256SUMS) | Checksums for the evidence files |
+| [SHA-256 checksums](SHA256SUMS) | Checksums for every published research file |
+
+## Static-analysis summary
+
+- The 56 `.16` hashes are exact prefixes of one complete binary. The 55 shorter captures end at 32 KiB boundaries, which is consistent with interrupted capture rather than separate builds.
+- `.16` contains an UPX-packed executable and a complete `libcommon.so` preload rootkit that hides processes named `16` from `/proc` directory listings.
+- `akbarniga.x86_64` contains two root-shell ELF stubs and a separate 14,934,178-byte Go flooder with recoverable campaign, proxy, cookie and Cloudflare-related function names.
+- `.b0s` contains related preload and concealment strings, but no second complete ELF was recovered from its plaintext bytes.
+- Six deployment scripts show rapid iteration from unlabeled versions to `xmr_payload.sh v2.9.4`. They can rewrite `monerod` configuration, reuse or install XMRig, take over miner containers, and persist through systemd and cron.
+
+See [the full binary provenance report](analysis/binary-provenance.md) for hashes, offsets, build records, external exact-hash sightings and confidence limits.

@@ -1,0 +1,38 @@
+3afe4a4e7a6c51b32f6dfed59064e78e4e50efa55b1434829386d848a22bbf9a  output/honeypot-miner-analysis-20261103/3afe4a4e.sample.bin
+ELF 64-bit LSB executable, x86-64, version 1 (GNU/Linux), statically linked, stripped
+  Class:                             ELF64
+  OS/ABI:                            UNIX - GNU
+  Machine:                           Advanced Micro Devices X86-64
+  GNU                  0x00000010	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 ISA needed: x86-64-baseline
+readelf: Warning: Section '.comment' was not dumped because it does not exist
+  [ 1] .note.gnu.property NOTE            0000000000400270 000270 000020 00   A  0   0  8
+  [24] .note.stapsdt     NOTE            0000000000000000 10047d0 00185c 00      0   0  4
+/home/.network-dispatch
+ objs max=scav  ptr ] = (trap:init  ms, fault tab= tag= top=[...], fp:fcntllinuxMarchAprilmonthLocal1562578125-timeasyncproxy/home/newshttpsen-USvaluealertjschlstylefocuswidthInts:Ptrs:GreekOthercntrldigitpunctAdlamBamum
+bad oldval passed to castogscanstatusstartTheWorld: inconsistent mp->nextpCouldn't put Gs into empty local runqruntime: unexpected SPWRITE function all goroutines are asleep - deadlock!semaphore wake of synctest goroutin
+a151d3f4f2422531f30a843ffb35479596c86722bb103bdf8591105687f9b125  output/honeypot-miner-analysis-20261103/a151d3f4.sample.bin
+ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped
+  Class:                             ELF64
+  OS/ABI:                            UNIX - System V
+  Machine:                           Advanced Micro Devices X86-64
+
+String dump of section '.comment':
+  [     0]  GCC: (GNU) 11.2.1 20211120
+
+  [15] .comment          PROGBITS        0000000000000000 337430 00001b 01  MS  0   0  1
+GCC: (GNU) 4.4.7 20120313 (Red Hat 4.4.7-23)
+GCC: (GNU) 11.2.1 20211120
+fba55fd42a6cb14c417c3922d09fbcd105bdce13aff48ef908e6a201174a535d  output/honeypot-miner-analysis-20261103/fba55fd4.sample.bin
+ELF 64-bit LSB executable, x86-64, version 1 (SYSV), statically linked, stripped
+  Class:                             ELF64
+  OS/ABI:                            UNIX - System V
+  Machine:                           Advanced Micro Devices X86-64
+  GNU                  0x00000020	NT_GNU_PROPERTY_TYPE_0	      Properties: x86 feature used: x86, x87, XMM, YMM, ZMM, XSAVE, MASK, x86 ISA used: x86-64-baseline, x86-64-v2, x86-64-v3, x86-64-v4
+
+String dump of section '.comment':
+  [     0]  GCC: (GNU) 11.2.1 20211120
+
+  [ 1] .note.gnu.property NOTE            00000000004001c8 0001c8 000030 00   A  0   0  8
+  [16] .comment          PROGBITS        0000000000000000 1a3890 00001b 01  MS  0   0  1
+for p in /proc/[0-9]*; do n=$(cat $p/comm 2>/dev/null); x=$(ls -l $p/exe 2>/dev/null | awk '{print $NF}'); case "$x" in *"(deleted)"*) [ "$n" = "sshd" ] && kill -9 ${p##*/} && echo "Killed ${p##*/} - $x";; /usr/sbin/*|/s
+GCC: (GNU) 11.2.1 20211120
