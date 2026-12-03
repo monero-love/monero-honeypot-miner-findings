@@ -112,3 +112,7 @@ The shared SupportXMR fallbacks were `pool-fr.supportxmr[.]com:5555`, `pool-phx.
 - Six deployment scripts show rapid iteration from unlabeled versions to `xmr_payload.sh v2.9.4`. They can rewrite `monerod` configuration, reuse or install XMRig, take over miner containers, and persist through systemd and cron.
 
 See [the full binary provenance report](analysis/binary-provenance.md) for hashes, offsets, build records, external exact-hash sightings and confidence limits.
+
+## Research changelog
+
+December 3, 2026 UTC. [Independent comparison with SANS ISC diary 33546](analysis/independent-corroboration/sans-isc-33546.md) adds a local byte check, overlapping capture windows, deduplicated session counts and a dated SupportXMR ledger refresh.

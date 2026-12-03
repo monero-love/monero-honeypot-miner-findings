@@ -1,0 +1,19 @@
+utc,source,event
+2025-12-20 00:29:43,SupportXMR,first visible payout for configured address
+2026-10-25 00:04:35,SANS ISC,recorded upload
+2026-10-25 10:09:15,SANS ISC,recorded upload
+2026-10-25 16:41:28,SANS ISC,recorded upload
+2026-10-27 04:13:12,SANS ISC,recorded upload
+2026-10-27 13:25:42,SANS ISC,recorded upload
+2026-10-27 21:23:45.624927,Monero Love,first exact-hash sighting
+2026-10-28 14:11:28,SANS ISC,recorded upload
+2026-10-30,SANS ISC,isolated shell measurements
+2026-11-03 20:37:55.061542,Monero Love,last sighting in original wallet table
+2026-11-03 20:43:27,Monero Love,original static scan complete
+2026-11-05,Loopback,published miner and ASN report
+2026-11-06 00:27:27.149709,Monero Love,last exact-hash sighting in extended snapshot
+2026-12-01,Monero Love,published payout investigation
+2026-12-02 00:38:43,GitHub,complete analysis dataset commit
+2026-12-02 20:02:10,Monero Love,previous isolated guest trace began
+2026-12-03 03:17:01,SANS ISC,"diary published Dec 3, timestamp of version 1 update"
+2026-12-03 12:03:17,SupportXMR,last visible payout at Dec 3 check

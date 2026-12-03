@@ -1,0 +1,5 @@
+view,distinct_sensor_session_pairs,scope
+sightings,16555,cumulative through Nov 6 snapshot
+file uploads,11791,Oct 29 23:23:36 through Nov 6 00:59:30 collector receipt window
+present in both,10199,exact sensor and session key
+union,18147,retained keys across these two views
